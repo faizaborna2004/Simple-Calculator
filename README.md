@@ -10,6 +10,10 @@ Features
 - Subtraction (-)
 - Multiplication (*)
 - Division (/)
+- Square (x²)
+- Square Root (√)
+- Reciprocal (1/x)
+- Modulus (%)
 - Clear (C) button
 - Graphical User Interface (GUI)
 - Division by zero error handling
